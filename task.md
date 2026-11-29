@@ -96,7 +96,7 @@ A task should produce one small, reviewable outcome. If a task takes too many un
 
 ### 1B. Source inventory and current availability
 
-- [ ] **NC-011 — Re-open the official HMWSSB tanker dataset page.** Verify that the Telangana Open Data Portal source is still accessible and record the page URL and retrieval date.
+- [ ] **NC-011 — Re-open the official HMWSSB tanker dataset page.** BLOCKED on direct source verification: the official page could not be retrieved through the current research channel. Third-party OpenCity and Neer Vazhvu records are logged as leads in `docs/data_sources.md`; they are not accepted as official source evidence.
 - [ ] **NC-012 — Check for newly published months.** Determine the latest month currently available; do not assume the September 2026 cutoff in the earlier research is still current.
 - [ ] **NC-013 — Download the available tanker source files.** Retrieve the complete available history or the portal's official consolidated file, preserving original files.
 - [ ] **NC-014 — Record source metadata.** For every retrieved file, record dataset title, original URL, retrieval timestamp, reporting month, original filename, file size and SHA-256 checksum.
