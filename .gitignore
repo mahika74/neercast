@@ -1,0 +1,106 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.pytype/
+.pyre/
+.ipynb_checkpoints/
+
+# Python packaging/build
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+.vite/
+coverage/
+.npm/
+.eslintcache
+.prettier-cache/
+
+# Editors and operating systems
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+*.orig
+
+# Local source data and generated data products
+data/raw/**
+!data/raw/**/.gitkeep
+data/quarantine/**
+!data/quarantine/**/.gitkeep
+data/interim/**
+!data/interim/**/.gitkeep
+data/processed/**
+!data/processed/**/.gitkeep
+data/manifests/**
+!data/manifests/**/.gitkeep
+
+# Generated model/release artifacts and reports
+artifacts/releases/**
+!artifacts/releases/**/.gitkeep
+artifacts/active_release.json
+reports/data_audit/**
+!reports/data_audit/**/.gitkeep
+reports/model_evaluation/**
+!reports/model_evaluation/**/.gitkeep
+
+# Local databases and binary outputs
+*.duckdb
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.joblib
+*.onnx
+*.h5
+*.pt
+*.pth
+*.zip
+*.7z
+*.tar
+*.gz
+*.nc
