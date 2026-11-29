@@ -75,7 +75,7 @@ For bugs and decisions, use their own statuses as defined in those sections.
 | Current lifecycle stage | Planning and specification completed; implementation has not started |
 | Current phase | Phase 0 — repository setup and data feasibility gate (not started) |
 | Active task | None |
-| Next task | `NC-001` — create the NeerCast project repository |
+| Next task | `NC-011` — revalidate the official HMWSSB tanker source |
 | Git repository / URL | Not created or recorded yet |
 | Current branch | Not applicable yet |
 | Latest commit | Not applicable yet |
@@ -88,7 +88,7 @@ For bugs and decisions, use their own statuses as defined in those sections.
 
 **Implementation:** Not started. No data ingestion, data-cleaning pipeline, EDA, model, API, frontend or deployment task has been completed at this snapshot.
 
-**Task roadmap:** `task.md` contains 363 uniquely identified tasks (`NC-001` through `NC-363`). All are initially pending. No `NC-*` task should be marked `DONE` until its own acceptance checks are satisfied and recorded here or in the task evidence.
+**Task roadmap:** `task.md` contains 363 uniquely identified tasks (`NC-001` through `NC-363`). Repository foundation tasks NC-001–NC-005 and NC-010 are marked complete based on committed files; NC-006 is blocked pending data reuse-terms review; NC-007–NC-009 retain pending verification work. Remaining tasks are pending.
 
 **Immediate priority:** Begin Phase 0. Do not jump directly into modelling or dashboard implementation. First establish the repository and test the actual availability, schema, coverage and identity consistency of the source data.
 
@@ -132,12 +132,12 @@ Keep these documents at the root of the project repository. The filenames below 
 
 | File | Responsibility | Current status |
 |---|---|---|
-| `PRD.md` | What the product is, problem, users, goals, features, data constraints and acceptance criteria. | Version 1.0 prepared; source artifact currently named `neercast_prd.md`. |
+| `PRD.md` | What the product is, problem, users, goals, features, data constraints and acceptance criteria. | Version 1.0 prepared; canonical `PRD.md` is now in the repository. |
 | `architecture.md` | Application/data/ML flow, technology stack, folder structure, services and API contracts. | Version 1.0 prepared. |
 | `rules.md` | Approved libraries, coding conventions, data/ML restrictions, errors, tests, security and collaboration rules. | Version 1.0 prepared. |
 | `design.md` | Brand palette, typography, spacing, layout, components, charts and responsive/accessibility rules. | Version 1.0 prepared. |
-| `task.md` | Phased execution checklist with 363 task IDs (`NC-001`–`NC-363`). | Version 1.0 prepared; all tasks initially pending. |
-| `memory.md` | Current status, progress, decisions, issues, changes and cross-tool handoff history. | Version 1.0 created; update continuously. |
+| `task.md` | Phased execution checklist with 363 task IDs (`NC-001`–`NC-363`). | Version 1.0 prepared; NC-001–NC-005 and NC-010 updated from verified repository work. |
+| `memory.md` | Current status, progress, decisions, issues, changes and cross-tool handoff history. | Version 1.0 created; updated with repository foundation session. |
 
 ### 3.1 Document authority
 
@@ -546,3 +546,31 @@ Before making changes, the next person/tool must:
 # 18. Final project memory rule
 
 **The memory file must describe the real state of the project, not the intended state.** Keep it current, evidence-based and portable. Any person or tool taking over NeerCast should be able to tell what is finished, what is unfinished, what is blocked, why important decisions were made, what failed, what changed and exactly what to do next.
+
+
+---
+
+# 19. Repository foundation session — 2026-11-29
+
+## Verified GitHub work
+
+- Repository access was confirmed for `mahika74/neercast`; connected GitHub permissions reported push access.
+- Existing initial commit was preserved: `4e870407ce569b7fe32ecfc1cfbaea63e005899e` (`docs: add NeerCast project specifications`).
+- Canonical PRD was created as `PRD.md`; the superseded `neercast_prd.md` was deleted after copying its content.
+- Added `README.md`, `.gitignore`, `.env.example`, `.python-version`, `.nvmrc`, `LICENSE_DECISION.md`, source/methodology/limitations/model-card/runtime documentation, and the reviewed identity-override placeholder.
+- Added folder placeholders for frontend, backend, pipeline, data, artifacts, reports, scripts and GitHub Actions workflows.
+- Updated `task.md` to record NC-001–NC-005 and NC-010 as complete. NC-006 remains blocked pending official source reuse-terms review. NC-007 and NC-008 have runtime pin files but local installation/version checks remain pending. NC-009 still needs ignore-rule and branch workflow verification.
+- Changes were committed directly through GitHub. The current `main` history contains the original planning commit followed by the repository foundation file commits and task/memory status updates.
+
+## Not yet done / not claimed
+
+- No local Windows environment commands were run by the assistant.
+- Python/Node installations and runtime versions have not been verified on the user's machine.
+- Ignore-rule behaviour has not been tested locally.
+- The official HMWSSB source has not yet been revalidated in this session; no data snapshot was downloaded.
+- No data parser, ingestion pipeline, data audit, EDA, model, API, frontend application, CI, Docker or deployment has been implemented.
+- No license was selected and no source data was committed.
+
+## Next action
+
+Continue with NC-011 onward: re-open the official Telangana Open Data Portal source, record retrieval date/current publication and reuse terms, inspect available source files, then audit schema, field semantics, coverage, missing months and February 2026 section-regime changes before forecasting feasibility is decided.
