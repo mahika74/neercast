@@ -574,3 +574,12 @@ Before making changes, the next person/tool must:
 ## Next action
 
 Continue with NC-011 onward: re-open the official Telangana Open Data Portal source, record retrieval date/current publication and reuse terms, inspect available source files, then audit schema, field semantics, coverage, missing months and February 2026 section-regime changes before forecasting feasibility is decided.
+
+
+## Phase 0 source research addendum — 2026-11-29
+
+- Attempted to open the official Telangana Open Data Portal HMWSSB tanker dataset page; the research channel returned an internal/access error. This is not evidence that the portal itself is offline.
+- Found third-party corroboration on OpenCity: monthly CSV resource listings through February 2024, six fields (`year`, `month`, `division`, `section`, `noofbookings`, `delivered`), metadata marked updated 25 November 2025, and a Public Domain label. These details are not treated as the current official source metadata or definitive licensing.
+- Found a third-party Neer Vazhvu Hyderabad tanker page reporting coverage January 2022–September 2026, an empty December 2022 source file, and a February 2026 operational re-cut. This is a lead only; its aggregates and coverage are not adopted into NeerCast until checked against original official files.
+- Added these links and explicit verification steps to `docs/data_sources.md`.
+- NC-011 remains incomplete until official metadata and raw monthly files are directly verified. NC-006 remains blocked until the official reuse terms are reviewed.
