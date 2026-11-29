@@ -1,0 +1,3 @@
+# Authoritative, reviewed section identity overrides only.
+# Do not add fuzzy or name-similarity mappings. Record provenance for every entry.
+overrides: []
