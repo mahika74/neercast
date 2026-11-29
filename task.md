@@ -83,16 +83,16 @@ A task should produce one small, reviewable outcome. If a task takes too many un
 
 ### 1A. Project workspace and developer environment
 
-- [ ] **NC-001 — Create the NeerCast project repository.** Create the root repository using the selected monorepo name `neercast`.
-- [ ] **NC-002 — Add the baseline documents.** Place the agreed files at the repository root as `PRD.md`, `architecture.md`, `rules.md`, `design.md` and `task.md`.
-- [ ] **NC-003 — Add the root README.** Add a short project description, scope, technology summary, and links to the four baseline documents.
-- [ ] **NC-004 — Add the root `.gitignore`.** Ignore Python virtual environments, Node dependencies, caches, local environment files, raw data, interim data and generated temporary outputs.
-- [ ] **NC-005 — Add `.env.example`.** Document only the non-secret configuration variables defined by the architecture; do not add real secrets.
-- [ ] **NC-006 — Add a root license decision.** Choose a license only after checking the source dataset terms and intended repository reuse; document the decision.
-- [ ] **NC-007 — Install and pin the supported Python runtime.** Use the project runtime selected in the environment setup and document the exact version.
-- [ ] **NC-008 — Install and pin Node.js LTS.** Document the version used for local development and CI.
-- [ ] **NC-009 — Verify Git and GitHub workflow.** Confirm the repository can be cloned, branched, committed and pushed without including ignored data or environment files.
-- [ ] **NC-010 — Create the initial folder skeleton.** Create the `frontend/`, `backend/`, `pipeline/`, `data/`, `artifacts/`, `reports/`, `docs/`, `scripts/` and `.github/workflows/` directories from `architecture.md`.
+- [x] **NC-001 — Create the NeerCast project repository.** Created `mahika74/neercast`; initial clone, commit and push were verified by the user.
+- [x] **NC-002 — Add the baseline documents.** Added `PRD.md`, `architecture.md`, `rules.md`, `design.md`, `task.md` and `memory.md` at the repository root. Renamed the old `neercast_prd.md` to canonical `PRD.md`.
+- [x] **NC-003 — Add the root README.** Added a README describing scope, architecture, stack, source, documentation and current project status.
+- [x] **NC-004 — Add the root `.gitignore`.** Added ignore rules for secrets, Python/Node environments and caches, raw/interim/processed data, generated releases, databases and model artifacts. Runtime ignore-rule tests remain pending.
+- [x] **NC-005 — Add `.env.example`.** Added non-secret frontend API, backend data/release path, environment and CORS configuration placeholders.
+- [ ] **NC-006 — Add a root license decision.** BLOCKED: `LICENSE_DECISION.md` records that no license will be selected until official source reuse terms are reviewed; no `LICENSE` file was added.
+- [ ] **NC-007 — Install and pin the supported Python runtime.** `.python-version` and `docs/runtime.md` currently pin Python `3.14.10`; installation and local version verification are still pending.
+- [ ] **NC-008 — Install and pin Node.js LTS.** `.nvmrc` and `docs/runtime.md` currently pin Node.js `26.13.1`; installation and local version verification are still pending.
+- [ ] **NC-009 — Verify Git and GitHub workflow.** Repository clone/commit/push has been verified; branch workflow and ignored-file exclusion checks are still pending.
+- [x] **NC-010 — Create the initial folder skeleton.** Added the architecture-aligned frontend, backend, pipeline, data, artifacts, reports, docs, scripts and `.github/workflows` directory placeholders.
 
 ### 1B. Source inventory and current availability
 
